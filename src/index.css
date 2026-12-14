@@ -1,0 +1,45 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+html {
+  scroll-behavior: smooth;
+  scroll-padding-top: 80px;
+}
+
+body {
+  @apply bg-dark text-slate-300 font-sans antialiased;
+  background-image:
+    radial-gradient(ellipse 80% 50% at 50% -20%, rgba(56,189,248,0.15), transparent),
+    radial-gradient(ellipse 60% 40% at 80% 100%, rgba(167,139,250,0.1), transparent);
+  background-attachment: fixed;
+}
+
+section {
+  @apply relative py-24 px-6;
+}
+
+.container-x {
+  @apply max-w-6xl mx-auto;
+}
+
+.glass {
+  @apply bg-surface/60 backdrop-blur-md border border-border rounded-2xl;
+}
+
+.section-heading {
+  @apply text-3xl md:text-5xl font-bold tracking-tight;
+}
+
+.gradient-text {
+  @apply bg-gradient-to-r from-primary via-accent to-primary bg-clip-text text-transparent;
+  background-size: 200% auto;
+  animation: gradient-x 8s ease infinite;
+}
+
+.grid-pattern {
+  background-image:
+    linear-gradient(rgba(56,189,248,0.05) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(56,189,248,0.05) 1px, transparent 1px);
+  background-size: 40px 40px;
+}
